@@ -1,0 +1,42 @@
+# RetailPulse - Required Libraries
+# Install with: pip install -r requirements.txt
+
+# Core Data Science
+pandas==2.1.4
+numpy==1.26.2
+matplotlib==3.8.2
+seaborn==0.13.0
+plotly==5.18.0
+
+# Machine Learning
+scikit-learn==1.3.2
+xgboost==2.0.3
+shap==0.44.0
+optuna==3.5.0
+
+# Forecasting
+prophet==1.1.5
+torch==2.1.2
+pytorch-lightning==2.1.3
+
+# Data Validation
+great-expectations==0.18.8
+
+# Experiment Tracking
+mlflow==2.9.2
+
+# Dashboard
+streamlit==1.29.0
+
+# Drift Detection
+evidently==0.4.11
+
+# Database
+sqlalchemy==2.0.23
+psycopg2-binary==2.9.9
+
+# Utilities
+jupyter==1.0.0
+ipykernel==6.28.0
+python-dotenv==1.0.0
+openpyxl==3.1.2

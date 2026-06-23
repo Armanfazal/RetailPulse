@@ -1,0 +1,41 @@
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Data files (large files)
+data/raw/*.csv
+data/raw/*.xlsx
+data/processed/*.csv
+data/features/*.csv
+
+# MLflow runs
+mlflow_runs/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables (NEVER commit secrets!)
+.env
+*.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Model files (too large for git)
+*.pkl
+*.pt
+*.h5
+*.joblib
